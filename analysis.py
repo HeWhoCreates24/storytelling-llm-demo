@@ -48,3 +48,4 @@ plt.grid(axis='y', linestyle='--', alpha=0.7)
 # Save plot
 plt.savefig('inventory_turnover_2024.png')
 print("\nVisualization saved as 'inventory_turnover_2024.png'")
+#dataanalysis
