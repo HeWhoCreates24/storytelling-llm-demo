@@ -1,6 +1,6 @@
 # Inventory Turnover Analysis & Data Story
 
-**Prepared by:** Jules (AI Assistant)
+**Prepared by:** Jules (AI Assistant) 2
 **Date:** December 7, 2024
 **Contact:** 24f2008463@ds.study.iitm.ac.in
 
